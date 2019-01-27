@@ -1,1 +1,0 @@
-Detaljnije pročitajte na: https://github.com/oe3re/RE2017_3/blob/master/RE3_projekat_izvestaj.pdf
